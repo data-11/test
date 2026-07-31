@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #1f2933;
+    margin: 0;
+    padding: 0 0 3rem;
+}
+
+header {
+    background-color: #23395d;
+    color: #ffffff;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    margin: 0 0 0.3rem;
+    font-size: 1.6rem;
+}
+
+header p {
+    margin: 0;
+    color: #c8d3e0;
+    font-size: 0.9rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* --- Form --- */
+#student-form {
+    background: #ffffff;
+    border: 1px solid #dde3ea;
+    border-radius: 8px;
+    padding: 1.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    align-items: flex-end;
+    margin-bottom: 2rem;
+}
+
+#student-form .field {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 160px;
+}
+
+#student-form label {
+    font-size: 0.8rem;
+    margin-bottom: 0.3rem;
+    color: #52606d;
+}
+
+#student-form input {
+    padding: 0.5rem 0.6rem;
+    border: 1px solid #cbd2d9;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+#student-form button {
+    background-color: #2f6f6b;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+#student-form button:hover {
+    background-color: #245450;
+}
+
+/* --- Search --- */
+#search-wrapper {
+    margin-bottom: 1.2rem;
+}
+
+#search {
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #cbd2d9;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+/* --- Cards --- */
+#cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #dde3ea;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+    color: #23395d;
+}
+
+.card p {
+    margin: 0.2rem 0;
+    font-size: 0.9rem;
+}
+
+.status.active {
+    color: #2f7d32;
+}
+
+.status.inactive {
+    color: #b3261e;
+}
+
+.card-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.8rem;
+}
+
+.card-buttons button {
+    flex: 1 1 auto;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.8rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+.edit-btn { background-color: #3b6ea5; }
+.edit-btn:hover { background-color: #305a87; }
+
+.delete-btn { background-color: #b3261e; }
+.delete-btn:hover { background-color: #941f18; }
+
+.status-btn { background-color: #b98a2e; }
+.status-btn:hover { background-color: #96701f; }
+
+.save-btn { background-color: #2f6f6b; }
+.save-btn:hover { background-color: #245450; }
+
+.cancel-btn { background-color: #7b8794; }
+.cancel-btn:hover { background-color: #616e7c; }
+
+.card input {
+    width: 100%;
+    padding: 0.4rem 0.5rem;
+    margin-bottom: 0.4rem;
+    border: 1px solid #cbd2d9;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #7b8794;
+    padding: 2rem 0;
+}
